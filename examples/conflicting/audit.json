@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "selection": {
+    "label": "fictional-collection",
+    "declared_complete": true
+  },
+  "records": [
+    {
+      "type": "decision",
+      "revision_id": "rev-a",
+      "scope": "demo",
+      "key": "review-mode",
+      "value": "manual",
+      "disposition": "accepted",
+      "effective_from": "2026-01-01T00:00:00Z"
+    },
+    {
+      "type": "decision",
+      "revision_id": "rev-b",
+      "scope": "demo",
+      "key": "review-mode",
+      "value": "assisted",
+      "disposition": "accepted",
+      "effective_from": "2026-02-01T00:00:00Z"
+    }
+  ],
+  "evidence": []
+}

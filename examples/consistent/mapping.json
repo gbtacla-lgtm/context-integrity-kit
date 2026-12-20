@@ -1,0 +1,26 @@
+{
+  "mapping_version": "0.1",
+  "input_files": [
+    "records/record-01.md",
+    "records/record-02.md"
+  ],
+  "field_paths": {
+    "type": "type",
+    "revision_id": "revision_id",
+    "scope": "scope",
+    "key": "key",
+    "value": "value",
+    "disposition": "disposition",
+    "effective_from": "effective_from",
+    "effective_until": "effective_until",
+    "supersedes": "supersedes",
+    "evidence_refs": "evidence_refs",
+    "recorded_at": "recorded_at"
+  },
+  "enum_mappings": {},
+  "selection": {
+    "label": "fictional-collection",
+    "declared_complete": true
+  },
+  "evidence": []
+}
